@@ -58,30 +58,6 @@ Built with **Node.js, Express, MongoDB, and Mongoose**.
 
 ---
 
-## 📁 Project Structure
-
-project/
-│
-├── src/
-│   ├── controllers/
-│   │   ├── auth.controller.js
-│   │   └── tasks.controller.js
-│   ├── middleware/
-│   │   └── user.middleware.js
-│   ├── models/
-│   │   ├── user.model.js
-│   │   └── task.model.js
-│   ├── routes/
-│   │   ├── auth.routes.js
-│   │   └── post.routes.js
-│   └── server.js
-│
-├── .env
-├── package.json
-└── README.md
-
----
-
 ## 🔧 Environment Variables
 
 Create a `.env` file in the root directory:
@@ -93,12 +69,11 @@ JWT_SECRET=your_jwt_secret_here
 
 ---
 
-
 ## Installation & Setup
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Abhinav-Anil-5670/Task-Manager
 
 2. Install dependencies:
    ```bash
@@ -112,6 +87,5 @@ JWT_SECRET=your_jwt_secret_here
 
 ## For API DOCS
 
-    ```bash
-    http://localhost:3000/docs
+   http://localhost:3000/docs
 
