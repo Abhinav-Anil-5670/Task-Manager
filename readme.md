@@ -85,7 +85,9 @@ JWT_SECRET=your_jwt_secret_here
 
 ---
 
-## For API DOCS
+## 📚 API Documentation
 
-   http://localhost:3000/docs
+The API is documented using **Swagger UI**. Once the server is running, you can explore the endpoints interactively at:
+
+[http://localhost:3000/docs](http://localhost:3000/docs)
 
